@@ -1,0 +1,13 @@
+langchain-core
+langchain-google-genai
+langchain
+langgraph
+google-genai
+
+dotenv
+
+numpy
+pandas
+faiss-cpu
+
+pydantic
